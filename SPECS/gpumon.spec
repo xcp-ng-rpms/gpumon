@@ -2,7 +2,7 @@
 %global package_srccommit v24.1.0
 Name:           gpumon
 Version: 24.1.0
-Release: 100%{?xsrel}.1%{?dist}
+Release: 100%{?xsrel}.2%{?dist}
 Summary:        RRDD GPU metrics plugin
 Group:          System/Hypervisor
 License:        ISC
@@ -49,6 +49,9 @@ DESTDIR=%{buildroot} %{__make} install
 %{_unitdir}/xcp-rrdd-gpumon.service
 
 %changelog
+* Tue Dec 08 2026 Andrii Sultanov <andriy.sultanov@vates.tech> - 24.1.0-100.2
+- Rebuild with XAPI 26.1.23-2.2
+
 * Thu Nov 12 2026 Andrii Sultanov <andriy.sultanov@vates.tech> - 24.1.0-100.1
 - Sync with 24.1.0-100
 - *** Upstream changelog ***
